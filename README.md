@@ -6,7 +6,7 @@ I am a Senior Quantitative Scientist with over 15 years of experience in large-s
  - [PSI](https://github.com/MiroHallo/PSI) | HPC-parallelized Bayesian Parametric Slip Inversion — Fortran (MPI | CPU)
  - [NEOPSY](https://github.com/MiroHallo/NEOPSY) | HPC-parallelized Bayesian Inversion for Near-surface Imaging — Fortran (MPI | CPU)
  - [bayesian-intensity-loc](https://github.com/MiroHallo/bayesian-intensity-loc) | JAX-accelerated Bayesian earthquake location from seismic intensity — Python (JAX | CPU/GPU/TPU)
- - [bayesian-quake-loc](https://github.com/MiroHallo/bayesian-quake-loc) | Parallel Bayesian framework for 3D earthquake hypocenter location in 1D layered media — MATLAB (ParPool)
+ - [bayesian-quake-loc](https://github.com/MiroHallo/bayesian-quake-loc) | Parallel Bayesian framework for 3D earthquake hypocenter location in 1D layered media — MATLAB (parpool)
  - [seismic-gf-uncertainty](https://github.com/MiroHallo/seismic-gf-uncertainty) | Uncertainty quantification in Bayesian earthquake source inversions, HPC ready routines — Fortran
 
 ⚡ **Seismic Hazard Assessment Tools**
